@@ -1,1 +1,1 @@
-Fil de Soi 1 & Fil de Soi 2
+Faust, Max and PureData code to perform Fil de Soi 1 & Fil de Soi 2 for acoustic guitar and live electronics
